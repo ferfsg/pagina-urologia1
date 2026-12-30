@@ -33,6 +33,10 @@ export default config({
         imagenSobre: imagen('Imagen o foto de "Sobre mí"'),
         video: texto('Video (ruta del archivo)'),
         textoVideo: texto('Texto del video', true),
+        infografias: fields.array(
+          fields.object({ titulo: texto('Título'), imagen: imagen('Infografía') }),
+          { label: 'Infografías', itemLabel: (p) => p.fields.titulo.value },
+        ),
         galeria: fields.array(
           fields.object({ titulo: texto('Título'), detalle: texto('Detalle'), imagen: imagen('Foto') }),
           { label: 'Galería', itemLabel: (p) => p.fields.titulo.value },

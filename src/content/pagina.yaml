@@ -40,6 +40,13 @@ sobre: >-
 imagenSobre: /ilustraciones/imagenSobre.jpg
 video: /video/calculos-3d.mp4
 textoVideo: Reconstrucción en 3D de una tomografía, donde se ven cálculos en el riñón.
+infografias:
+  - titulo: Próstata
+    imagen: /ilustraciones/infografias/prostata.jpg
+  - titulo: Cálculos urinarios
+    imagen: /ilustraciones/infografias/calculos.jpg
+  - titulo: Infecciones urinarias y salud masculina
+    imagen: /ilustraciones/infografias/infecciones-salud-masculina.jpg
 galeria:
   - titulo: El hospital
     detalle: Pasillo del Hospital Obrero N.º 2.
