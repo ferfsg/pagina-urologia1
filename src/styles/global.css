@@ -59,6 +59,6 @@ video{display:block;width:100%;max-width:420px;margin:auto;border-radius:8px;bac
 .video{margin-bottom:28px;text-align:center}
 .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
 .galeria img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
-.pista{margin:28px 0 10px;color:var(--soft);font-size:1rem}
+.pista{margin:0 0 10px;color:var(--soft);font-size:1rem}
 .infografias{display:grid;gap:20px}
 .infografias img{display:block;width:100%;height:auto;border-radius:8px}

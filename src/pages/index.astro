@@ -39,7 +39,6 @@ const desc = `${d.nombre}, médico residente de urología en ${d.ciudad}.`;
     </section>
     <section id="areas">
       <h2>Áreas <em>de interés</em></h2>
-      <ul class="areas">{d.areas.map((a: any) => <li>{a.imagen && <img src={a.imagen} alt="" width="400" height="260" loading="lazy">}<b>{a.titulo}</b><span>{a.detalle}</span></li>)}</ul>
       <p class="pista">Toca una infografía para verla en grande.</p>
       <div class="infografias">{d.infografias.map((g: any) => <a href={g.imagen} target="_blank" rel="noopener"><img src={g.imagen} alt={`Infografía: ${g.titulo}`} width="1800" height="1350" loading="lazy"></a>)}</div>
     </section>

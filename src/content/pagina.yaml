@@ -19,19 +19,6 @@ consulta:
   - titulo: Chorro débil o muchas idas al baño de noche
     detalle: Conviene evaluar la próstata y la vejiga.
 imagenConsulta: /ilustraciones/imagenConsulta.svg
-areas:
-  - titulo: Próstata
-    detalle: Crecimiento benigno y detección de cáncer.
-    imagen: /ilustraciones/areas/0/imagen.svg
-  - titulo: Cálculos urinarios
-    detalle: Diagnóstico y prevención.
-    imagen: /ilustraciones/areas/1/imagen.svg
-  - titulo: Infecciones urinarias
-    detalle: Sobre todo las repetidas.
-    imagen: /ilustraciones/areas/2/imagen.svg
-  - titulo: Salud masculina
-    detalle: Disfunción eréctil y fertilidad.
-    imagen: /ilustraciones/areas/3/imagen.svg
 sobre: >-
   Soy médico residente de urología en el Hospital Obrero N.º 2 de la Caja
   Nacional de Salud, en Cochabamba. Estudié medicina en la Universidad Mayor de
