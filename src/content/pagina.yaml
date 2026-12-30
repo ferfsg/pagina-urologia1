@@ -3,7 +3,7 @@ cargo: Médico residente de urología.
 presentacion: >-
   Información clara sobre salud de riñones, vejiga, próstata y aparato
   reproductor masculino.
-portada: /ilustraciones/portada.svg
+portada: /ilustraciones/portada.jpg
 urgencias:
   - titulo: Dolor testicular súbito
     detalle: Acude a emergencias de inmediato.
@@ -37,7 +37,19 @@ sobre: >-
   Nacional de Salud, en Cochabamba. Estudié medicina en la Universidad Mayor de
   San Simón. Me interesa explicar cada problema en palabras sencillas para que
   puedas decidir con información.
-imagenSobre: /ilustraciones/imagenSobre.svg
+imagenSobre: /ilustraciones/imagenSobre.jpg
+video: /video/calculos-3d.mp4
+textoVideo: Reconstrucción en 3D de una tomografía, donde se ven cálculos en el riñón.
+galeria:
+  - titulo: El hospital
+    detalle: Pasillo del Hospital Obrero N.º 2.
+    imagen: /ilustraciones/galeria/0/imagen.jpg
+  - titulo: Control radiológico
+    detalle: Imagen con contraste durante un procedimiento.
+    imagen: /ilustraciones/galeria/1/imagen.jpg
+  - titulo: Tomografía
+    detalle: Corte del abdomen donde se ven los riñones y la vejiga.
+    imagen: /ilustraciones/galeria/2/imagen.jpg
 ciudad: Cochabamba, Bolivia
 whatsapp: '59165742673'
 instagram: https://www.instagram.com/fernandosolizguzman/

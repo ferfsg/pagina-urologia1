@@ -31,6 +31,12 @@ export default config({
         ),
         sobre: texto('Sobre mí', true),
         imagenSobre: imagen('Imagen o foto de "Sobre mí"'),
+        video: texto('Video (ruta del archivo)'),
+        textoVideo: texto('Texto del video', true),
+        galeria: fields.array(
+          fields.object({ titulo: texto('Título'), detalle: texto('Detalle'), imagen: imagen('Foto') }),
+          { label: 'Galería', itemLabel: (p) => p.fields.titulo.value },
+        ),
         ciudad: texto('Ciudad'),
         whatsapp: texto('WhatsApp (solo números, con 591)'),
         instagram: fields.url({ label: 'Instagram' }),

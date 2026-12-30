@@ -19,14 +19,14 @@ const desc = `${d.nombre}, médico residente de urología en ${d.ciudad}.`;
 </head>
 <body>
   <div class="top"><div class="wrap"><span>{d.ciudad}</span><a href={wa} {...ext}>{tel}</a><a href={d.instagram} {...ext}>Instagram</a><a href={d.facebook} {...ext}>Facebook</a></div></div>
-  <div class="mast"><div class="mono" aria-hidden="true">FSG</div><nav aria-label="Secciones"><a href="#consulta">Cuándo consultar</a><a href="#areas">Áreas</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav></div>
+  <div class="mast"><div class="mono" aria-hidden="true">FSG</div><nav aria-label="Secciones"><a href="#consulta">Cuándo consultar</a><a href="#areas">Áreas</a><a href="#imagenes">Imágenes</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav></div>
   <header><div class="wrap hero">
     <div>
       <h1>{d.nombre}</h1>
       <p><strong>{d.cargo}</strong>{d.presentacion}</p>
       <a class="btn" href={wa} {...ext}>Escribir por WhatsApp</a>
     </div>
-    {d.portada && <img src={d.portada} alt="" width="480" height="400">}
+    {d.portada && <img src={d.portada} alt={`${d.nombre} en quirófano`} width="900" height="1125">}
   </div></header>
   <main class="wrap">
     <section id="consulta">
@@ -41,16 +41,21 @@ const desc = `${d.nombre}, médico residente de urología en ${d.ciudad}.`;
       <h2>Áreas <em>de interés</em></h2>
       <ul class="areas">{d.areas.map((a: any) => <li>{a.imagen && <img src={a.imagen} alt="" width="400" height="260" loading="lazy">}<b>{a.titulo}</b><span>{a.detalle}</span></li>)}</ul>
     </section>
+    <section id="imagenes">
+      <h2>En <em>imágenes</em></h2>
+      {d.video && <figure class="video"><video controls muted loop playsinline preload="metadata" poster={d.video.replace('.mp4', '.jpg')} src={d.video}></video><figcaption>{d.textoVideo}</figcaption></figure>}
+      <div class="galeria">{d.galeria.map((g: any) => <figure><img src={g.imagen} alt={g.titulo} loading="lazy"><figcaption><b>{g.titulo}</b>{g.detalle}</figcaption></figure>)}</div>
+    </section>
     <section id="sobre" class="sobre">
       <div><h2>Sobre <em>mí</em></h2><p>{d.sobre}</p></div>
-      {d.imagenSobre && <img src={d.imagenSobre} alt="" width="400" height="300" loading="lazy">}
+      {d.imagenSobre && <img src={d.imagenSobre} alt="Práctica de cirugía laparoscópica en un simulador" width="1100" height="750" loading="lazy">}
     </section>
     <section id="contacto">
       <h2>Contacto</h2>
       <div class="actions"><a class="btn primary" href={wa} {...ext}>WhatsApp {tel}</a><a class="btn" href={d.instagram} {...ext}>Instagram</a><a class="btn" href={d.facebook} {...ext}>Facebook</a></div>
       <p>{d.ciudad}. En una urgencia no esperes respuesta por mensaje: acude a emergencias.</p>
     </section>
-    <footer><p>Esta página es informativa y no reemplaza una consulta médica. Las ilustraciones son esquemáticas.</p></footer>
+    <footer><p>Esta página es informativa y no reemplaza una consulta médica. Las ilustraciones son esquemáticas. Las imágenes médicas no incluyen datos de pacientes.</p></footer>
   </main>
 </body>
 </html>
