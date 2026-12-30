@@ -28,12 +28,14 @@ imagenSobre: /ilustraciones/imagenSobre.jpg
 video: /video/calculos-3d.mp4
 textoVideo: Reconstrucción en 3D de una tomografía, donde se ven cálculos en el riñón.
 infografias:
-  - titulo: Próstata
+  - titulo: Próstata. Crecimiento benigno y detección de cáncer.
     imagen: /ilustraciones/infografias/prostata.jpg
-  - titulo: Cálculos urinarios
+  - titulo: Cálculos urinarios. Diagnóstico y prevención.
     imagen: /ilustraciones/infografias/calculos.jpg
-  - titulo: Infecciones urinarias y salud masculina
-    imagen: /ilustraciones/infografias/infecciones-salud-masculina.jpg
+  - titulo: Infecciones urinarias. Cuando se repiten, conviene buscar la causa.
+    imagen: /ilustraciones/infografias/infecciones.jpg
+  - titulo: Salud masculina. Salud sexual, fertilidad y testículos.
+    imagen: /ilustraciones/infografias/salud-masculina.jpg
 galeria:
   - titulo: El hospital
     detalle: Pasillo del Hospital Obrero N.º 2.
