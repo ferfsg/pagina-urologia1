@@ -1,0 +1,53 @@
+:root{color-scheme:light;--bg:#f7fafb;--card:#fff;--tx:#102a36;--soft:#425e6a;--brand:#0b5566;--on:#fff;--line:#cbdce1;--urgent:#9b2c22}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1c23;--card:#112730;--tx:#e7f1f3;--soft:#adc5cc;--brand:#7accd8;--on:#06242c;--line:#284650;--urgent:#ffa99d}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:960px;margin:auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(1.7rem,5vw,2.2rem);margin:0 0 24px;text-transform:uppercase}
+h2 em{font-style:normal;color:var(--brand)}
+h3{font-size:1.2rem;margin:0 0 4px}
+p{color:var(--soft);max-width:60ch;text-wrap:pretty}
+a{color:var(--brand);font-weight:600;touch-action:manipulation}
+a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.top{background:#20222f;color:#d5d9e4;font-size:.95rem;border-bottom:1px solid #3b3e50}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:center;column-gap:28px}
+.top span,.top a,nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.top a{color:#4fd3e3}
+.mast{background:#20222f;text-align:center;padding:20px 16px 6px}
+.mono{width:68px;height:76px;margin:0 auto 10px;display:grid;place-items:center;padding-bottom:6px;background:#c9a13b;color:#20222f;font:700 1.25rem Montserrat,system-ui,sans-serif;clip-path:polygon(0 0,100% 0,100% 68%,50% 100%,0 68%)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;column-gap:30px}
+nav a{color:#fff;font:700 .85rem Montserrat,system-ui,sans-serif;text-transform:uppercase}
+.top a:focus-visible,nav a:focus-visible,header a:focus-visible{outline-color:#4fd3e3}
+header{color:#fff;background:linear-gradient(135deg,#1d3557,#3d5a80 55%,#24324f);padding:56px 0}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px;align-items:center}
+.hero img{width:100%;max-width:440px;margin:auto}
+h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 20px}
+header p{color:#dcecf0;margin:0 0 28px}
+header strong{color:#fff;display:block;font:italic 600 1.1rem Montserrat,system-ui,sans-serif;text-transform:uppercase;margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:2px;border:2px solid var(--brand);text-decoration:none;user-select:none;-webkit-user-select:none;transition:transform 140ms cubic-bezier(.23,1,.32,1),opacity 140ms ease}
+.btn:active{transform:scale(.97)}
+.primary{background:var(--brand);color:var(--on)}
+header .btn{background:#b3261e;border-color:#b3261e;color:#fff;text-transform:uppercase;font:700 .9rem Montserrat,system-ui,sans-serif}
+@media(hover:hover) and (pointer:fine){.btn:hover{opacity:.86}nav a:hover{text-decoration:underline}}
+@media(prefers-reduced-motion:reduce){.btn{transition:opacity 140ms ease}.btn:active{transform:none;opacity:.75}}
+section{padding:56px 0 0}
+.banda{width:100%;border-radius:8px;margin-bottom:28px}
+ul{list-style:none;padding:0;margin:0}
+li{padding:14px 0;border-top:1px solid var(--line)}
+li b{display:block}
+li span{color:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 40px}
+.urgent h3,.urgent b{color:var(--urgent)}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.areas li{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;padding:0 0 18px}
+.areas img{width:100%;margin-bottom:14px}
+.areas b,.areas span{display:block;padding:0 18px}
+.sobre{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 40px;align-items:center}
+.sobre img{width:100%;border-radius:8px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.actions .btn{flex:1 1 220px}
+footer{margin-top:56px;padding:24px 0 40px;border-top:1px solid var(--line);font-size:1rem}

@@ -1,0 +1,44 @@
+nombre: Dr. Fernando Soliz Guzman
+cargo: Médico residente de urología.
+presentacion: >-
+  Información clara sobre salud de riñones, vejiga, próstata y aparato
+  reproductor masculino.
+portada: /ilustraciones/portada.svg
+urgencias:
+  - titulo: Dolor testicular súbito
+    detalle: Acude a emergencias de inmediato.
+  - titulo: No poder orinar
+    detalle: Es una urgencia.
+  - titulo: Dolor lumbar intenso
+    detalle: Si hay fiebre, acude a emergencias.
+consulta:
+  - titulo: Sangre en la orina
+    detalle: Aunque no duela y desaparezca sola.
+  - titulo: Bulto en un testículo
+    detalle: Pide una revisión pronto.
+  - titulo: Chorro débil o muchas idas al baño de noche
+    detalle: Conviene evaluar la próstata y la vejiga.
+imagenConsulta: /ilustraciones/imagenConsulta.svg
+areas:
+  - titulo: Próstata
+    detalle: Crecimiento benigno y detección de cáncer.
+    imagen: /ilustraciones/areas/0/imagen.svg
+  - titulo: Cálculos urinarios
+    detalle: Diagnóstico y prevención.
+    imagen: /ilustraciones/areas/1/imagen.svg
+  - titulo: Infecciones urinarias
+    detalle: Sobre todo las repetidas.
+    imagen: /ilustraciones/areas/2/imagen.svg
+  - titulo: Salud masculina
+    detalle: Disfunción eréctil y fertilidad.
+    imagen: /ilustraciones/areas/3/imagen.svg
+sobre: >-
+  Soy médico residente de urología en el Hospital Obrero N.º 2 de la Caja
+  Nacional de Salud, en Cochabamba. Estudié medicina en la Universidad Mayor de
+  San Simón. Me interesa explicar cada problema en palabras sencillas para que
+  puedas decidir con información.
+imagenSobre: /ilustraciones/imagenSobre.svg
+ciudad: Cochabamba, Bolivia
+whatsapp: '59165742673'
+instagram: https://www.instagram.com/fernandosolizguzman/
+facebook: https://www.facebook.com/fernando.solizguzman/

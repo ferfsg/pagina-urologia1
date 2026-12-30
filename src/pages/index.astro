@@ -1,0 +1,56 @@
+---
+import { load } from 'js-yaml';
+import crudo from '../content/pagina.yaml?raw';
+import '../styles/global.css';
+const d = load(crudo) as any;
+const wa = `https://wa.me/${d.whatsapp}`;
+const tel = `+${d.whatsapp}`.replace(/^\+591/, "+591 ");
+const ext = { target: '_blank', rel: 'noopener' };
+const desc = `${d.nombre}, médico residente de urología en ${d.ciudad}.`;
+---
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{d.nombre} | Urología</title>
+  <meta name="description" content={desc}>
+  <meta name="theme-color" content="#20222f">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="top"><div class="wrap"><span>{d.ciudad}</span><a href={wa} {...ext}>{tel}</a><a href={d.instagram} {...ext}>Instagram</a><a href={d.facebook} {...ext}>Facebook</a></div></div>
+  <div class="mast"><div class="mono" aria-hidden="true">FSG</div><nav aria-label="Secciones"><a href="#consulta">Cuándo consultar</a><a href="#areas">Áreas</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav></div>
+  <header><div class="wrap hero">
+    <div>
+      <h1>{d.nombre}</h1>
+      <p><strong>{d.cargo}</strong>{d.presentacion}</p>
+      <a class="btn" href={wa} {...ext}>Escribir por WhatsApp</a>
+    </div>
+    {d.portada && <img src={d.portada} alt="" width="480" height="400">}
+  </div></header>
+  <main class="wrap">
+    <section id="consulta">
+      <h2>Cuándo consultar <em>al urólogo</em></h2>
+      {d.imagenConsulta && <img class="banda" src={d.imagenConsulta} alt="" width="900" height="300" loading="lazy">}
+      <div class="cols">
+        <div class="urgent"><h3>Ve a emergencias</h3><ul>{d.urgencias.map((i: any) => <li><b>{i.titulo}</b><span>{i.detalle}</span></li>)}</ul></div>
+        <div><h3>Pide una consulta</h3><ul>{d.consulta.map((i: any) => <li><b>{i.titulo}</b><span>{i.detalle}</span></li>)}</ul></div>
+      </div>
+    </section>
+    <section id="areas">
+      <h2>Áreas <em>de interés</em></h2>
+      <ul class="areas">{d.areas.map((a: any) => <li>{a.imagen && <img src={a.imagen} alt="" width="400" height="260" loading="lazy">}<b>{a.titulo}</b><span>{a.detalle}</span></li>)}</ul>
+    </section>
+    <section id="sobre" class="sobre">
+      <div><h2>Sobre <em>mí</em></h2><p>{d.sobre}</p></div>
+      {d.imagenSobre && <img src={d.imagenSobre} alt="" width="400" height="300" loading="lazy">}
+    </section>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="actions"><a class="btn primary" href={wa} {...ext}>WhatsApp {tel}</a><a class="btn" href={d.instagram} {...ext}>Instagram</a><a class="btn" href={d.facebook} {...ext}>Facebook</a></div>
+      <p>{d.ciudad}. En una urgencia no esperes respuesta por mensaje: acude a emergencias.</p>
+    </section>
+    <footer><p>Esta página es informativa y no reemplaza una consulta médica. Las ilustraciones son esquemáticas.</p></footer>
+  </main>
+</body>
+</html>
